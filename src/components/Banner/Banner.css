@@ -1,0 +1,132 @@
+.banner-container{
+    position: relative;
+    display: flex;
+    padding-top: 4rem;
+}
+
+.home-bannerImage-container{
+    position: absolute;
+    top: -100px;
+    right: -150px;
+    z-index: -2;
+    max-width: 100%;
+}
+
+
+.home-image-section{
+    flex: 1;
+    display: flex;
+}
+
+.home-primary-image{
+    width: 750px;
+    height: 640px;
+    object-fit: cover;
+    margin-left: 170px;
+}
+
+.banner-text{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.primary-heading{
+    font-size: clamp(2rem, 5vw, 4rem);
+    color: #4c4c4c;
+    max-width: 600px;
+    
+}
+
+.primary-text{
+    font-size: clamp(1rem, 3vw, 1.5rem);
+        color: #6a6a6a;
+        margin: 1.5rem 0rem;
+}
+.sencodary-button{
+    padding: 1rem 2.5rem;
+    background-color: #5dcefb;
+    outline: none;
+    border: none;
+    border-radius: 5rem;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sencodary-button:hover{
+    background-color: #81d5f7;
+}
+
+
+@media (max-width: 1000px) {
+    .home-bannerImage-container{
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 600px) {
+     .home-bannerImage-container{
+        max-width: 600px;
+
+    }
+   
+    .home-primary-image {
+ 
+        width: 30rem;
+        height: 330px;
+        object-fit: cover;
+        margin-left: 5px;
+
+
+    }
+ .img{
+    width: 400px;
+     height: 100%;
+    }
+
+    .banner-container{
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .home-image-section{
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .primary-heading{
+        text-align: center;
+        max-width: 90%;
+    }
+
+    .primary-text{
+        text-align: center;
+        max-width: 80%;
+    }
+
+    .banner-text{
+      
+        justify-content: center;
+        align-items: center;
+        margin-top: 1rem;
+        margin-left: 0 !important;
+    }
+    .sencodary-button{
+        font-size: 1rem;
+        padding: 0.8rem 2rem;
+        cursor: pointer;
+    }
+
+}
+
+@media (max-width: 600px) {
+    .home-bannerImage-container{
+        display: none;
+    }
+}
